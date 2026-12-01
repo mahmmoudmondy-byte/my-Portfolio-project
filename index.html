@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevNest - وكالة برمجة وتطوير</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #e2e8f0;
+            min-height: 100vh;
+            direction: rtl;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        header { background: rgba(255,255,255,0.05); padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .logo { font-size: 1.8rem; font-weight: 800; color: #0ea5e9; margin-bottom: 10px; }
+        .logo span { color: #f97316; }
+        
+        .hero { text-align: center; padding: 100px 0; }
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+        .hero h1 .highlight { color: #0ea5e9; }
+        .goal { background: #7c3aed; color: #fff; padding: 20px 40px; border-radius: 10px; display: inline-block; font-size: 1.5rem; font-weight: 600; }
+        
+        .section { padding: 60px 0; }
+        .section-title h2 { font-size: 2rem; color: #0ea5e9; }
+        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .service-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 15px; padding: 30px; transition: transform 0.3s; }
+        .service-card:hover { transform: translateY(-5px); }
+        .service-card h3 { font-size: 1.3rem; margin-bottom: 15px; color: #fff; }
+        .service-card p { color: #94a3b8; font-size: 0.95rem; }
+        
+        footer { background: rgba(0,0,0,0.3); padding: 40px 0 20px; text-align: center; }
+        .cta-section { text-align: center; padding: 40px; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 15px; margin: 40px 0; }
+        .cta-button { display: inline-block; background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%); color: #fff; padding: 15px 40px; border-radius: 30px; text-decoration: none; font-weight: 600; transition: transform 0.3s; }
+        .cta-button:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+    <header class="container">
+        <div class="logo">DevNest<span>.</span></div>
+        <p>وكالة برمجة وتطوير مواقع وأنظمة ذكية من شخص واحد</p>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <h1 class="highlight">نبني، أنت تنمو 🌱</h1>
+            <p>وكالة تكنولوجيا متكاملة بـ 7 موظفين ذكيين</p>
+            <div class="goal">🎯 الهدف الأسبوعي: $500</div>
+        </section>
+        <section class="section">
+            <div class="section-title"><h2>الخدمات الرئيسية</h2></div>
+            <div class="services">
+                <div class="service-card"><h3>تصميم وتطوير مواقع</h3><p>مواقع سريعة، متجاوبة، محسنة لمحركات البحث</p></div>
+                <div class="service-card"><h3>تطبيقات ويب حديثة</h3><p>Next.js، React، Node.js – أداء احترافي</p></div>
+                <div class="service-card"><h3>أنظمة داخلية</h3><p>ERP، CRM، أنظمة الحجز – حلول متكاملة</p></div>
+                <div class="service-card"><h3>WhatsApp Business Integration</h3><p>دردشة، حجز، دفع</p></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="section-title"><h2>فريقنا المتميز</h2></div>
+            <p>7 موظفين AI يعملون لوحدهم 24/7</p>
+        </section>
+        <section class="cta-section">
+            <h3>جاهز لبداية مشروعك؟</h3>
+            <a href="mailto:hello@devnest.sa" class="cta-button">ابدأ الآن →</a>
+        </section>
+        <footer>
+            <div class="contact-info">
+                <span>📞 01208907166</span>
+                <span>📧 hello@devnest.sa</span>
+                <span>🌐 devnest.sa</span>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>
